@@ -537,6 +537,7 @@ def submit(path):
              (phase=="details" and not p.get("extras") and e.get("no_more_changes") is True),
              "没有通过主体检查或未核对当前写入，不能报完成")
     r=record("proof")
+    need(r.get("batch")==state["batch"] and state["batch"],"回读与当前写入批次不符")
     complete=action=="finish"
     if complete and "main_digest" in p:
         need(digest(r)!=p["main_digest"] and e["proof"]!=p["main_proof"],
@@ -573,7 +574,6 @@ def submit(path):
         commit(root,state,"unsafe_readback","blocked",evidence,faults=faults,
                task=state["task"] if phase=="review" else "main")
         raise Stop("、".join(faults))
-    need(r.get("batch")==state["batch"] and state["batch"],"回读与当前写入批次不符")
     need(digest({k:v for k,v in r.items() if k!="batch"})!=p["before_digest"],"写入前证据不能代替本批回读")
     need(e.get("matched") is True,"未判断画面是否符合该阶段的目标")
     if complete:

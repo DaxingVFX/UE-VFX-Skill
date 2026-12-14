@@ -1,8 +1,8 @@
 # Unreal VFX Skill
 
-`$unreal-vfx` 用于在 Unreal Engine 中拆解参考、制作和修改 Niagara 特效，并在 Sequencer 中编排与验收镜头。当前源码为 **v4.1.0**。
+`$unreal-vfx` 用于在 Unreal Engine 中拆解参考、制作和修改 Niagara 特效，并在 Sequencer 中编排与验收镜头。当前源码为 **v4.1.1**。
 
-[制作规范](skills/unreal-vfx/SKILL.md) · [使用说明](skills/unreal-vfx/README.md) · [v2.0.0–v4.0.1 技术变更](CHANGELOG.md)
+[制作规范](skills/unreal-vfx/SKILL.md) · [使用说明](skills/unreal-vfx/README.md) · [技术变更记录](CHANGELOG.md)
 
 ## 共同作者
 
@@ -12,7 +12,7 @@
 
 三位作者共同参与本项目的设计讨论、开发与迭代，贡献均等，署名不分先后。团队使用 AI 辅助开发与审查，技术决策和发布审核由团队负责。
 
-[下载 Unreal VFX 安装包与源码](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
+[下载 Unreal VFX v4.1.1 安装包与源码](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v4.1.1) · [历史版本](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
 
 ## 安装
 
@@ -31,9 +31,14 @@
 | [references/](skills/unreal-vfx/references/) | 元素、动作、Niagara、材质与镜头专项 |
 | [scripts/](skills/unreal-vfx/scripts/) | 工序记录、成片核验、素材检索、通道与 UV 检查、贴图处理 |
 
+## UE 5.9 兼容性
+
+团队在 UE 5.9.0（CL 61469031）上使用 v4.1.0 完成过一条 6 秒的 Sequencer 镜头。保存并重开工程后，核对了 13 个 Niagara 系统的编译状态、堆栈和 22 处组件绑定，并逐帧核验了 1280 × 720、24 fps 的 144 帧成片。此记录仅覆盖该镜头与当时的工具组合。v4.1.1 的工序脚本修复已通过离线回归，未在编辑器中重跑该镜头。
+
 ## 工具与依赖
 
-- 制作前按 [UE 兼容性说明](skills/unreal-vfx/references/ue-compatibility.md) 核对编辑器、工程、可用工具与参数。
+- 制作前必须按 [UE 兼容性说明](skills/unreal-vfx/references/ue-compatibility.md) 核对编辑器、工程、可用工具、参数与写入能力。工具不可用时必须停止相关写入，恢复后重新核验。
+- [UE 5.9.0（CL 61469031）迁移表](skills/unreal-vfx/references/ue-compatibility.md#niagara) 列出了 5 个 Niagara 接口的参数变化，例如 `SetEmitterData` 的 `emitter` 改为 `emitterRef`。该表只用于迁移旧脚本，不能据此认定所有工具组合或制作流程都已通过实机验证。
 - 工序检查使用 Python 标准库。执行方式见 [工序检查](skills/unreal-vfx/references/workflow-gate.md)。
 - `inspect_shot.py` 需要本机可调用的 `ffprobe`，`inspect_channels.py` 需要 Pillow。工具按对应任务使用。
 - 归玥材质资产不随包分发。使用项目中实际存在的材质前，先核对父级、开关及输入。
