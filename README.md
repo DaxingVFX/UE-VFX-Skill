@@ -2,6 +2,106 @@
 
 一套面向 Unreal Engine Niagara 的 AI 辅助特效制作工具。可以从参考视频拆解节奏和运动，也可以从一张设计稿规划特效的形态、材质、出场和消散，再回到工程里制作与复查。
 
+## 作品与工程实录 · Showcase
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1yVC2zwE4h/"><img src="https://github.com/user-attachments/assets/f3546f2b-5e5b-4b48-a271-83d88e4e2284" width="736" alt="炽轮三连 · 三颗火球环绕、依次出击并命中目标 | Three fireballs orbit, launch and strike in sequence"></a>
+</p>
+
+<p align="center">
+  <strong>炽轮三连</strong>　UE 5.9 · Niagara · Handoff v1.6<br>
+  <a href="https://www.bilibili.com/video/BV1yVC2zwE4h/">成片与设计稿 0:09</a>　·　<a href="https://www.bilibili.com/video/BV1cUCQzCEkY/">开源预告 0:52</a>　·　<a href="https://www.bilibili.com/video/BV1JdC9z2ESM/">开源正片 10:42</a>　·　<a href="#下载与安装">下载与安装</a>
+</p>
+
+<details>
+<summary><strong>UE 工程实录 · 49 秒 ｜ Inside Niagara</strong></summary>
+
+**换个视角，拆开一颗火球**
+
+00:02 解锁相机，00:09 选中火球，00:19 查看拖尾材质，00:30 查看 Niagara 的尺寸和透明度曲线。最后回到 Sequencer，看三次出击如何错开。
+
+https://github.com/user-attachments/assets/aac1ca9f-a336-45e8-a8c3-0e78e2afbc3a
+
+**成片与四格设计稿 · 9 秒**
+
+前 6 秒是 UE 渲染，后 3 秒是 AI 生成的四格设计稿。人物只标示站位。
+
+https://github.com/user-attachments/assets/3fe0a6bf-2ad1-48a8-94a9-cf58c109786e
+
+</details>
+
+<details>
+<summary><strong>水莲五版、法阵返修与火焰缺口 ｜ Iteration & review</strong></summary>
+
+**水莲 · V2.0.1 至 V2.1.5** · [正片 01:48](https://www.bilibili.com/video/BV1JdC9z2ESM/?t=108)
+
+看水球落下时，花瓣与飞溅的水珠能否分开辨认。[03:00](https://www.bilibili.com/video/BV1JdC9z2ESM/?t=180) 对比水球下调 4.6 厘米前后的轨迹。
+
+https://github.com/user-attachments/assets/64414708-a609-476f-84c3-a0ed396886b6
+
+**法阵 · 初稿与两轮返修** · [正片 03:43](https://www.bilibili.com/video/BV1JdC9z2ESM/?t=223)
+
+沿着左侧光线看它在哪里转向、与另一道光汇合。各轮 AI 评委不同，分数仅供这组案例复盘。
+
+https://github.com/user-attachments/assets/f6789984-0e03-4dcd-bb2d-4f65ba1bcf10
+
+**火焰 · 返修后还缺了什么** · [正片 04:16](https://www.bilibili.com/video/BV1JdC9z2ESM/?t=256)
+
+左右两侧的火焰衔接更准了，中心仍有缺口。后半段展示 V4 如何区分新建特效与接手旧工程。
+
+https://github.com/user-attachments/assets/3bcc0ea7-f6e5-4788-86c5-cb7c73186115
+
+早期参考对照 · [水莲与 UE 回放](https://www.bilibili.com/video/BV1FCCszAE4e/)（[参考原作 · Jie_v22](https://www.bilibili.com/video/BV1jM1qzaEsV/)） · [加入工程规范后的对照](https://www.bilibili.com/video/BV1TRywzJESH/)
+
+</details>
+
+<details>
+<summary><strong>从四格设计稿到三次出击 ｜ Concept to Niagara</strong></summary>
+
+**Handoff v1.6 · 空间与节奏** · [正片 05:19](https://www.bilibili.com/video/BV1JdC9z2ESM/?t=319)
+
+设计稿给出了依次出击的顺序。团队选择每隔 16 帧发射一颗，再从侧面检查前后遮挡和拖尾走势。
+
+https://github.com/user-attachments/assets/2f17b6f3-5dc2-48a5-8a37-fd387f88dc86
+
+**在时间线上找到第二颗火球** · [正片 08:33](https://www.bilibili.com/video/BV1JdC9z2ESM/?t=513)
+
+三次出击分别位于第 56、72、88 帧。片中用示意图说明如何定位第二颗，未展示现场改参后的回放。
+
+https://github.com/user-attachments/assets/80edc515-3785-4dc3-8846-e1329064a1e4
+
+</details>
+
+<details>
+<summary><strong>归玥材质与美术评审 ｜ Materials & art direction</strong></summary>
+
+**Guiyue Free · 拆解拖尾材质** · [正片 07:09](https://www.bilibili.com/video/BV1JdC9z2ESM/?t=429)
+
+从焰心、外焰、闪光和拖尾找到对应贴图与材质参数。索引不含归玥材质资产。
+
+https://github.com/user-attachments/assets/8efc8f60-ab22-4c46-9eee-94ca83cad553
+
+**ArtSkill · 配色、形态和节奏** · [正片 07:55](https://www.bilibili.com/video/BV1JdC9z2ESM/?t=475)
+
+先看观众的视线被哪一层吸引，再决定返修顺序。评分脚本只对输入分数加权，不会自行观看视频。
+
+https://github.com/user-attachments/assets/c198ef25-e819-49f5-85be-03fe9a8f505a
+
+</details>
+
+<details>
+<summary><strong>开源预告 · 52 秒 ｜ Trailer</strong></summary>
+
+**水莲、法阵与炽轮三连**
+
+快速浏览版本对照、设计稿、材质实例和 Niagara 曲线。此片拍摄于开源前。
+
+https://github.com/user-attachments/assets/5a250b94-be6d-40d1-9788-8a8abe26baf4
+
+感谢归玥提供材质架构，八一丨BAYI 提供特效指导。演示中的第三方素材仍适用各自的授权条件。
+
+</details>
+
 **UE 5.9 兼容性**　团队在 UE 5.9.0（CL 61469031）上用 Unreal VFX v4.1.0 完成过一次 Niagara 制作、Sequencer 编排和成片验收。使用前必须核对当前编辑器的可用工具和参数，详见 [Niagara 参数迁移表](Unreal-VFX-skill/skills/unreal-vfx/references/ue-compatibility.md#niagara)。
 
 ## 下载与安装
