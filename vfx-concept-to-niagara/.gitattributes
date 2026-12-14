@@ -1,0 +1,8 @@
+* text=auto
+*.md text eol=lf
+*.txt text eol=lf
+*.yaml text eol=lf
+*.py text eol=lf
+*.zip binary
+# Preserve the exact bytes of the published Skill snapshot.
+/skills/** -text

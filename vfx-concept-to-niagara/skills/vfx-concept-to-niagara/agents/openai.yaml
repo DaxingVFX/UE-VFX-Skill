@@ -1,0 +1,4 @@
+interface:
+  display_name: "特效原画与 Niagara 动态设计"
+  short_description: "特效原画拆解、三维分层、节奏方案、材质造型和实战可读性评审"
+  default_prompt: "使用 $vfx-concept-to-niagara 分析这套原画的主次、空间和节奏，给出 Niagara 分层及材质造型随时间变化的方案。若有实机画面，指出首要偏差和复验方法。先不操作工程。"

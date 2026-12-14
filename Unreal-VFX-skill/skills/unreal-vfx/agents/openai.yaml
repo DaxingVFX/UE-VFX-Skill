@@ -1,0 +1,6 @@
+interface:
+  display_name: "UE 特效制作 V4.1.0"
+  short_description: "按节奏、层次与工序，从手稿、视频或创意制作和修改可编辑的 UE 特效"
+  default_prompt: "请使用 $unreal-vfx Skill，严格遵循其中的制作流程和技术规范。先确认加载并读完相关规范，依次完成参考拆解、资产规划、制作和验收。"
+policy:
+  allow_implicit_invocation: true

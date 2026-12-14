@@ -29,10 +29,12 @@
 
 | 项目 | 调用名 | 用途 |
 | --- | --- | --- |
-| Unreal VFX | `$unreal-vfx` | 拆解参考视频，制作 Niagara 特效，编排镜头并检查工程改动与成片 |
-| Handoff | `$vfx-concept-to-niagara` | 把原画与分镜拆成空间层次、运动节奏和材质变化，区分画面证据与设计推演 |
-| Guiyue Free | `$guiyue-free` | 查询归玥免费版 v5.7.2 母材质的开关、参数和动态通道 |
-| ArtSkill | `$ue-vfx-art-direction` | 评审色彩、形态和节奏，定位画面问题并提出返修建议 |
+| [Unreal VFX](Unreal-VFX-skill/README.md) | `$unreal-vfx` | 拆解参考视频，制作 Niagara 特效，编排镜头并检查工程改动与成片 |
+| [Handoff](vfx-concept-to-niagara/README.md) | `$vfx-concept-to-niagara` | 把原画与分镜拆成空间层次、运动节奏和材质变化，区分画面证据与设计推演 |
+| [Guiyue Free](guiyue-free/README.md) | `$guiyue-free` | 查询归玥免费版 v5.7.2 母材质的开关、参数和动态通道 |
+| [ArtSkill](ue-vfx-art-direction/README.md) | `$ue-vfx-art-direction` | 评审色彩、形态和节奏，定位画面问题并提出返修建议 |
+
+[贡献与开发声明](CONTRIBUTORS.md) · [代码审查人](.github/CODEOWNERS) · [Unreal VFX 变更记录](Unreal-VFX-skill/CHANGELOG.md) · [Handoff 变更记录](vfx-concept-to-niagara/CHANGELOG.md)
 
 ## 开发与资料来源
 
