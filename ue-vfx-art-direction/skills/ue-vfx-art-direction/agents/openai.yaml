@@ -1,4 +1,0 @@
-interface:
-  display_name: "UE 特效美术设计与制作决策"
-  short_description: "将课程与参考画面转为分层、节奏、受限材质实例方案与成片评审"
-  default_prompt: "使用 $ue-vfx-art-direction 设计一道紫白刀光，说明各层如何配合、哪些数值可以调整、怎样检查画面。这次只给方案，不操作工程。"

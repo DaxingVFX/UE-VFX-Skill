@@ -28,7 +28,7 @@
 
 我们参考网络特效教学视频、公开技术资料和美术案例，整理了适用于 Unreal Engine 实时特效的美术判断、制作方法与评审标准。原课程及教学内容的权利归各自权利人所有。ArtSkill 不包含原始视频、音频、截图、字幕文件、模型权重或配套工程资产。
 
-[美术原理](ue-vfx-art-direction/skills/ue-vfx-art-direction/references/art-principles.md) 保留了第 08–10 课的学习记录与时间码。课程名称、讲师及原始链接尚待核实。文末列出的公开技术参考资料与这三节课的出处分开记录。
+[ArtSkill 已暂时下架](ue-vfx-art-direction/README.md)。原版第 08–10 课学习记录所涉及的课程名称、讲师及原始链接尚待核实，团队正在寻找替代方案。
 
 ## 第三方内容
 

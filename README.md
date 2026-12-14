@@ -81,7 +81,7 @@ https://github.com/user-attachments/assets/80edc515-3785-4dc3-8846-e1329064a1e4
 
 https://github.com/user-attachments/assets/8efc8f60-ab22-4c46-9eee-94ca83cad553
 
-**ArtSkill · 配色、形态和节奏** · [正片 07:55](https://www.bilibili.com/video/BV1JdC9z2ESM/?t=475)
+**ArtSkill · 配色、形态和节奏**（[历史演示，Skill 暂时下架](ue-vfx-art-direction/README.md)） · [正片 07:55](https://www.bilibili.com/video/BV1JdC9z2ESM/?t=475)
 
 先看观众的视线被哪一层吸引，再决定返修顺序。评分脚本只对输入分数加权，不会自行观看视频。
 
@@ -111,13 +111,13 @@ https://github.com/user-attachments/assets/5a250b94-be6d-40d1-9788-8a8abe26baf4
 | Unreal VFX · 视频复刻与工程检查 | [v4.1.1](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v4.1.1/unreal-vfx-v4.1.1.zip) | [源码](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v4.1.1/unreal-vfx-v4.1.1-source.zip) |
 | Handoff · 从设计稿规划 Niagara 动作 | [v1.6](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/vfx-concept-to-niagara-v1.6.zip) | [源码](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/vfx-concept-to-niagara-v1.6-source.zip) |
 | Guiyue Free · 归玥免费版参数索引 | [适用材质 v5.7.2](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/guiyue-free.zip) | [源码](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/guiyue-free-source.zip) |
-| ArtSkill · 特效美术设计与评审 | [下载](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/ue-vfx-art-direction.zip) | [源码](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/ue-vfx-art-direction-source.zip) |
+| ArtSkill · 特效美术设计与评审 | [暂时下架](ue-vfx-art-direction/README.md) | 暂停提供 |
 
-首次使用请下载上表中需要的安装包，解压后把含有 `SKILL.md` 的同名目录放进 `$HOME/.agents/skills/`，然后新建对话。四个 Skill 可以单独安装。同一 Skill 的不同版本请选择其中一个，切换前请先备份旧版。
+首次使用请下载上表中需要的安装包，解压后把含有 `SKILL.md` 的同名目录放进 `$HOME/.agents/skills/`，然后新建对话。目前可下载的三个 Skill 均可单独安装。同一 Skill 的不同版本请选择其中一个，切换前请先备份旧版。
 
 [Unreal VFX v4.1.1 更新说明](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v4.1.1) · [v4.1.1 校验清单](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v4.1.1/SHA256SUMS.txt)
 
-[首发版本的 15 个安装包及 4 个源码包](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14) · [SHA-256 校验清单](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/SHA256SUMS.txt)
+[首发版本现提供的 14 个安装包及 3 个源码包](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14) · [首发 SHA-256 校验清单（含已下架的两项记录）](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/SHA256SUMS.txt)
 
 请先备份 UE 工程，并在运行前确认允许修改的资产和目录。
 
@@ -136,7 +136,7 @@ https://github.com/user-attachments/assets/5a250b94-be6d-40d1-9788-8a8abe26baf4
 | [Unreal VFX](Unreal-VFX-skill/README.md) | `$unreal-vfx` | 拆解参考视频，制作 Niagara 特效，编排镜头并检查工程改动与成片 |
 | [Handoff](vfx-concept-to-niagara/README.md) | `$vfx-concept-to-niagara` | 把原画与分镜拆成空间层次、运动节奏和材质变化，区分画面证据与设计推演 |
 | [Guiyue Free](guiyue-free/README.md) | `$guiyue-free` | 查询归玥免费版 v5.7.2 母材质的开关、参数和动态通道 |
-| [ArtSkill](ue-vfx-art-direction/README.md) | `$ue-vfx-art-direction` | 评审色彩、形态和节奏，定位画面问题并提出返修建议 |
+| [ArtSkill](ue-vfx-art-direction/README.md) | 暂时下架 | 部分参考课程的版权归属及授权范围尚待核实，待完成内容替换与完善后重新上架。 |
 
 [贡献与开发声明](CONTRIBUTORS.md) · [代码审查人](.github/CODEOWNERS) · [Unreal VFX 变更记录](Unreal-VFX-skill/CHANGELOG.md) · [Handoff 变更记录](vfx-concept-to-niagara/CHANGELOG.md)
 
