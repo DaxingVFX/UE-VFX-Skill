@@ -28,13 +28,13 @@
 
 我们参考网络特效教学视频、公开技术资料和美术案例，整理了适用于 Unreal Engine 实时特效的美术判断、制作方法与评审标准。原课程及教学内容的权利归各自权利人所有。ArtSkill 不包含原始视频、音频、截图、字幕文件、模型权重或配套工程资产。
 
-[ArtSkill 已暂时下架](ue-vfx-art-direction/README.md)。原版第 08–10 课学习记录所涉及的课程名称、讲师及原始链接尚待核实，团队正在寻找替代方案。
+ArtSkill [暂时下架](ue-vfx-art-direction/README.md)。
 
 ## 第三方内容
 
 Unreal VFX Skill 的部分技术资料和工具参考或沿用了 [Baylel-Games/unreal-vfx-skill](https://github.com/Baylel-Games/unreal-vfx-skill)、`UE-VFX-Production01_v1` 和 `game-vfx`。第三方内容保留原作者署名和适用的许可条款，三人共同署名仅涵盖团队的原创工作。
 
-[上游 MIT 许可](Unreal-VFX-skill/skills/unreal-vfx/LICENSE) 和 [第三方声明](Unreal-VFX-skill/skills/unreal-vfx/THIRD_PARTY_NOTICES.txt) 的适用范围以原文为准。团队有权授权的原创部分采用[根目录 MIT 许可证](LICENSE)。[ArtSkill 中来源待核实的部分](ue-vfx-art-direction/README.md)在核实前不纳入该许可范围。共同署名不改变第三方内容的授权范围。
+[上游 MIT 许可](Unreal-VFX-skill/skills/unreal-vfx/LICENSE) 和 [第三方声明](Unreal-VFX-skill/skills/unreal-vfx/THIRD_PARTY_NOTICES.txt) 的适用范围以原文为准。团队有权授权的原创部分采用[根目录 MIT 许可证](LICENSE)。ArtSkill 的许可范围见[目录说明](ue-vfx-art-direction/README.md)。共同署名不改变第三方内容的授权范围。
 
 ## 外部依赖与工程操作
 

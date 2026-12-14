@@ -136,7 +136,7 @@ https://github.com/user-attachments/assets/5a250b94-be6d-40d1-9788-8a8abe26baf4
 | [Unreal VFX](Unreal-VFX-skill/README.md) | `$unreal-vfx` | 拆解参考视频，制作 Niagara 特效，编排镜头并检查工程改动与成片 |
 | [Handoff](vfx-concept-to-niagara/README.md) | `$vfx-concept-to-niagara` | 把原画与分镜拆成空间层次、运动节奏和材质变化，区分画面证据与设计推演 |
 | [Guiyue Free](guiyue-free/README.md) | `$guiyue-free` | 查询归玥免费版 v5.7.2 母材质的开关、参数和动态通道 |
-| [ArtSkill](ue-vfx-art-direction/README.md) | 暂时下架 | 部分参考课程的版权归属及授权范围尚待核实，待完成内容替换与完善后重新上架。 |
+| [ArtSkill](ue-vfx-art-direction/README.md) | 暂时下架 | 特效美术设计与评审 |
 
 [贡献与开发声明](CONTRIBUTORS.md) · [代码审查人](.github/CODEOWNERS) · [Unreal VFX 变更记录](Unreal-VFX-skill/CHANGELOG.md) · [Handoff 变更记录](vfx-concept-to-niagara/CHANGELOG.md)
 
@@ -152,7 +152,7 @@ https://github.com/user-attachments/assets/5a250b94-be6d-40d1-9788-8a8abe26baf4
 
 Alex_yu、DaxingVFX 和 moyksk001 共同署名的原创代码与文档按根目录 [MIT 许可证](LICENSE) 授权。使用、修改或分发这些内容时，请保留版权声明和许可全文。
 
-- [ArtSkill](ue-vfx-art-direction/README.md) 中来源待核实的部分，包括第 08–10 课的相关学习记录，在核实前不纳入根目录 MIT 许可证的覆盖范围。
+- ArtSkill 的许可范围见[目录说明](ue-vfx-art-direction/README.md)。
 - 第三方代码、资料、课程和资产的权利归各自权利人所有，适用各自的授权条件。根目录 MIT 许可证不为第三方内容另行授权。详见[共同署名与开发声明](CONTRIBUTORS.md)和[第三方声明](Unreal-VFX-skill/skills/unreal-vfx/THIRD_PARTY_NOTICES.txt)。
 
 ### 来源补充
