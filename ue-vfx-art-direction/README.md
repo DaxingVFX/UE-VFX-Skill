@@ -40,4 +40,6 @@ python scripts/review.py general 8 9 7 8 9 8
 
 [美术原理](skills/ue-vfx-art-direction/references/art-principles.md) 保留了第 08–10 课的观察记录、时间码和补充参考资料。三节课的课程名称、讲师及原始链接尚待核实。
 
+本子目录部分内容来源待核实，在核实前不纳入根目录 MIT 许可证的覆盖范围。
+
 原课程与教学内容的权利归各自权利人所有。本包不含原始课程视频、音频、截图、字幕文件、模型权重或配套工程资产。

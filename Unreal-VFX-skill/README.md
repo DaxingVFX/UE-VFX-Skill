@@ -43,7 +43,9 @@
 - `inspect_shot.py` 需要本机可调用的 `ffprobe`，`inspect_channels.py` 需要 Pillow。工具按对应任务使用。
 - 归玥材质资产不随包分发。使用项目中实际存在的材质前，先核对父级、开关及输入。
 
-## 上游声明
+## 许可证与上游声明
+
+团队有权授权的原创代码和文档采用 [MIT 许可证](skills/unreal-vfx/LICENSE-MIT.txt)。第三方代码和资料沿用原有授权条件。
 
 [原包 LICENSE](skills/unreal-vfx/LICENSE) 与 [第三方声明](skills/unreal-vfx/THIRD_PARTY_NOTICES.txt) 保留上游署名和许可范围。
 

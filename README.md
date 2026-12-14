@@ -48,6 +48,13 @@
 - Guiyue Free 只提供参数索引和使用说明，不包含归玥材质资产或付费内容。
 - ArtSkill 参考网络教学视频、公开技术资料和美术案例整理。原课程及教学内容的权利归各自权利人所有，包内不含课程视频、音频、截图、字幕或配套工程资产。
 
-## 授权与来源补充
+## 许可证与适用范围
 
-团队确认，Unreal VFX 中与 `game-vfx` 共有的 9 篇参考文档由团队原创，`inspect_channels.py`、`uv_arc.py` 和 `find_textures.py` 三个脚本已取得再分发授权。原包保留了核对前的说明，以上述更新为准。第三方内容保留原署名及适用许可。项目级许可证尚未选定，ArtSkill 第 08–10 课的具体出处仍待补充。
+Alex_yu、DaxingVFX 和 moyksk001 共同署名的原创代码与文档按根目录 [MIT 许可证](LICENSE) 授权。使用、修改或分发这些内容时，请保留版权声明和许可全文。
+
+- [ArtSkill](ue-vfx-art-direction/README.md) 中来源待核实的部分，包括第 08–10 课的相关学习记录，在核实前不纳入根目录 MIT 许可证的覆盖范围。
+- 第三方代码、资料、课程和资产的权利归各自权利人所有，适用各自的授权条件。根目录 MIT 许可证不为第三方内容另行授权。详见[共同署名与开发声明](CONTRIBUTORS.md)和[第三方声明](Unreal-VFX-skill/skills/unreal-vfx/THIRD_PARTY_NOTICES.txt)。
+
+### 来源补充
+
+团队确认，Unreal VFX 中与 `game-vfx` 共有的 9 篇参考文档由团队原创，`inspect_channels.py`、`uv_arc.py` 和 `find_textures.py` 三个脚本已取得再分发授权。原包保留了核对前的说明，以上述更新为准。上述三个脚本的再分发授权不代表团队有权将其改为 MIT 许可。

@@ -39,6 +39,10 @@ v4.1.0 在 UE 5.9.0（CL 61469031）上有 Niagara 与 Sequencer 整镜验收记
 
 工序记录会校验检查脚本的指纹。正在制作的任务必须保留原脚本和原记录，新任务再使用修正版。若提交了其他批次的回读或缺少批号，必须停止写入并核对当前阶段，重新取得本批的真实回读。禁止改写旧证据。
 
+## 许可证
+
+Alex_yu、DaxingVFX 和 moyksk001 的原创部分采用 [MIT 许可证](LICENSE-MIT.txt)。[原包许可](LICENSE) 和[第三方声明](THIRD_PARTY_NOTICES.txt) 保持不变。来自 `game-vfx` 的 `inspect_channels.py`、`uv_arc.py` 和 `find_textures.py` 已获再分发授权，团队的 MIT 许可不覆盖这三个脚本及其他第三方内容。
+
 ## 怎样核对执行结果
 
 - 制作前必须说清依据、主动作的判断标准、打算复用和新建哪些资产。

@@ -34,7 +34,7 @@
 
 Unreal VFX Skill 的部分技术资料和工具参考或沿用了 [Baylel-Games/unreal-vfx-skill](https://github.com/Baylel-Games/unreal-vfx-skill)、`UE-VFX-Production01_v1` 和 `game-vfx`。第三方内容保留原作者署名和适用的许可条款，三人共同署名仅涵盖团队的原创工作。
 
-[上游 MIT 许可](Unreal-VFX-skill/skills/unreal-vfx/LICENSE) 和 [第三方声明](Unreal-VFX-skill/skills/unreal-vfx/THIRD_PARTY_NOTICES.txt) 的适用范围以原文为准。团队仅能为有权授权的内容选择项目许可证。共同署名不改变第三方内容的授权范围。
+[上游 MIT 许可](Unreal-VFX-skill/skills/unreal-vfx/LICENSE) 和 [第三方声明](Unreal-VFX-skill/skills/unreal-vfx/THIRD_PARTY_NOTICES.txt) 的适用范围以原文为准。团队有权授权的原创部分采用[根目录 MIT 许可证](LICENSE)。[ArtSkill 中来源待核实的部分](ue-vfx-art-direction/README.md)在核实前不纳入该许可范围。共同署名不改变第三方内容的授权范围。
 
 ## 外部依赖与工程操作
 
