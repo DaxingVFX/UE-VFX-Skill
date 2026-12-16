@@ -1,0 +1,4 @@
+*.zip binary
+*.md text eol=lf
+*.yaml text eol=lf
+*/skills/** -text
