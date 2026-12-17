@@ -109,15 +109,15 @@ Thanks to Guiyue (归玥) for the material architecture and 八一丨BAYI for VF
 
 | Skill | English ZIP | English source |
 | --- | --- | --- |
-| Unreal VFX · Match reference videos and check project changes | [v4.1.1](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/Unreal-VFX-skill/releases/unreal-vfx-v4.1.1-en.zip) | [Browse files](Unreal-VFX-skill/skills/unreal-vfx/) |
-| Handoff · Plan Niagara motion from concept art | [v1.6](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/vfx-concept-to-niagara/releases/vfx-concept-to-niagara-v1.6-en.zip) | [Browse files](vfx-concept-to-niagara/skills/vfx-concept-to-niagara/) |
-| Guiyue Free · Look up free material parameters | [For materials v5.7.2](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/guiyue-free/releases/guiyue-free-en.zip) | [Browse files](guiyue-free/skills/guiyue-free/) |
+| Unreal VFX · Match reference videos and check project changes | [v4.1.1](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v4.1.1/unreal-vfx-v4.1.1-en.zip) | [Browse files](Unreal-VFX-skill/skills/unreal-vfx/) |
+| Handoff · Plan Niagara motion from concept art | [v1.6](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/vfx-concept-to-niagara-v1.6-en.zip) | [Browse files](vfx-concept-to-niagara/skills/vfx-concept-to-niagara/) |
+| Guiyue Free · Look up free material parameters | [For materials v5.7.2](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/guiyue-free-en.zip) | [Browse files](guiyue-free/skills/guiyue-free/) |
 
 The English packages translate the documentation and prompts. The original Python scripts are unchanged, so some diagnostics remain in Chinese. Guiyue parameter names keep the spelling used in the editor.
 
 Download the package you need. Extract it and place the folder containing `SKILL.md` in `$HOME/.agents/skills/`. Start a new conversation. Each Skill can be installed independently. The English and Chinese versions use the same Skill names. Install one version of each at a time and back up the old folder outside the skills directory before switching.
 
-[English Unreal VFX v4.1.0](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/Unreal-VFX-skill/releases/unreal-vfx-v4.1.0-en.zip) · [Original v4.1.1 release](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v4.1.1) · [Original launch packages](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
+[English Unreal VFX v4.1.0](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/unreal-vfx-v4.1.0-en.zip) · [Original v4.1.1 release](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v4.1.1) · [Original launch packages](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
 
 Back up your UE project first. Confirm which assets and directories may be changed before running the tools.
 

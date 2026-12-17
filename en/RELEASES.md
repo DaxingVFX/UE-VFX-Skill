@@ -16,9 +16,9 @@ A stale readback containing an error from an earlier batch could incorrectly blo
 
 | Skill | English installer | English source archive |
 | --- | --- | --- |
-| Unreal VFX v4.1.1 | [Download ZIP](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/Unreal-VFX-skill/releases/unreal-vfx-v4.1.1-en.zip) | [Source](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/dist/unreal-vfx-v4.1.1-en-source.zip) |
-| Handoff v1.6 | [Download ZIP](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/vfx-concept-to-niagara/releases/vfx-concept-to-niagara-v1.6-en.zip) | [Source](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/dist/vfx-concept-to-niagara-v1.6-en-source.zip) |
-| Guiyue Free for v5.7.2 materials | [Download ZIP](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/guiyue-free/releases/guiyue-free-en.zip) | [Source](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/dist/guiyue-free-en-source.zip) |
+| Unreal VFX v4.1.1 | [Download ZIP](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v4.1.1/unreal-vfx-v4.1.1-en.zip) | [Source](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v4.1.1/unreal-vfx-v4.1.1-en-source.zip) |
+| Handoff v1.6 | [Download ZIP](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/vfx-concept-to-niagara-v1.6-en.zip) | [Source](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/vfx-concept-to-niagara-v1.6-en-source.zip) |
+| Guiyue Free for v5.7.2 materials | [Download ZIP](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/guiyue-free-en.zip) | [Source](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/guiyue-free-en-source.zip) |
 
 Handoff and Guiyue Free were unchanged in the original v4.1.1 update. The Guiyue index contains no material assets.
 
@@ -33,8 +33,8 @@ These results apply only to the original release. The English packages have not 
 
 Each Skill can be installed on its own. Download the installer for the version you want. The source archives include project documentation. GitHub's automatically generated source archives are snapshots of the repository.
 
-- [Unreal VFX v4.1.0 installer](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/Unreal-VFX-skill/releases/unreal-vfx-v4.1.0-en.zip) · [v4.1.0 source](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/dist/unreal-vfx-v4.1.0-en-source.zip) · [All Unreal VFX installers](Unreal-VFX-skill/releases/)
-- [Handoff v1.2 installer](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/vfx-concept-to-niagara/releases/vfx-concept-to-niagara-v1.2-en.zip) · [All Handoff installers](vfx-concept-to-niagara/releases/)
-- [Guiyue Free installer](guiyue-free/releases/) · [Source archives](dist/)
+- [Unreal VFX v4.1.0 installer](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/unreal-vfx-v4.1.0-en.zip) · [v4.1.0 source](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/unreal-vfx-v4.1.0-en-source.zip) · [All Unreal VFX installers](https://github.com/DaxingVFX/UE-VFX-Skill/releases)
+- [Handoff v1.2 installer](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/vfx-concept-to-niagara-v1.2-en.zip) · [All Handoff installers](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
+- [Guiyue Free installer](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/guiyue-free-en.zip) · [Source archives](https://github.com/DaxingVFX/UE-VFX-Skill/releases)
 
 The team confirms permission to redistribute `inspect_channels.py`, `uv_arc.py` and `find_textures.py` from `game-vfx`. The original notices remain in the packages. This clarification supersedes earlier statements about redistribution of those three scripts. Third-party content retains its original credits and applicable licenses. See [license and scope](README.md#license-and-scope).
