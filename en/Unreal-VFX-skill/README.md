@@ -14,7 +14,7 @@ Use `$unreal-vfx` to analyze references, build and revise Niagara effects in Unr
 
 All three authors contributed equally to design discussions, development and iteration. Names are listed in no particular order. The team used AI to assist with development and review. The team is responsible for technical decisions and release approval.
 
-[Download Unreal VFX v4.1.1 in English](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/Unreal-VFX-skill/releases/unreal-vfx-v4.1.1-en.zip) · [English packages](releases/) · [Original v4.1.1 release and source](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v4.1.1) · [Previous original releases](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
+[Download Unreal VFX v4.1.1 in English](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v4.1.1/unreal-vfx-v4.1.1-en.zip) · [English packages](../RELEASES.md) · [Original v4.1.1 release and source](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v4.1.1) · [Previous original releases](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
 
 ## Installation
 
