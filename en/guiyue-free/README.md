@@ -6,7 +6,7 @@
 
 [Full index](skills/guiyue-free/SKILL.md) · [LTS name mapping](skills/guiyue-free/references/lts-names.md) · [Niagara dynamic channels](skills/guiyue-free/references/dynamic.md)
 
-[English ZIP](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/guiyue-free/releases/guiyue-free-en.zip) · [English source archive](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/dist/guiyue-free-en-source.zip) · [Original Guiyue Free release](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
+[English ZIP](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/guiyue-free-en.zip) · [English source archive](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/guiyue-free-en-source.zip) · [Original Guiyue Free release](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
 
 ## Co-authors
 
