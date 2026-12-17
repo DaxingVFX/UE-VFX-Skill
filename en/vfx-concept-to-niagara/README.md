@@ -6,7 +6,7 @@
 
 [Skill entry point](skills/vfx-concept-to-niagara/SKILL.md) · [Technical changes from v1.2 to v1.6](CHANGELOG.md)
 
-[English ZIP](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/vfx-concept-to-niagara/releases/vfx-concept-to-niagara-v1.6-en.zip) · [English source archive](https://github.com/DaxingVFX/UE-VFX-Skill/raw/refs/heads/main/en/dist/vfx-concept-to-niagara-v1.6-en-source.zip) · [Original Handoff v1.6 release](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
+[English ZIP](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/vfx-concept-to-niagara-v1.6-en.zip) · [English source archive](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/v2026.12.14/vfx-concept-to-niagara-v1.6-en-source.zip) · [Original Handoff v1.6 release](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
 
 ## Co-authors
 
