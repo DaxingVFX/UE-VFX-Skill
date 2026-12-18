@@ -1,6 +1,6 @@
 # UE VFX Skill
 
-**简体中文** · [English documentation and Skill downloads](en/README.md)（英文为未经验证的直译）
+**简体中文** · [English documentation and Skill downloads](en/README.md)（英文为未经验证的直译） · [讨论区](https://github.com/DaxingVFX/UE-VFX-Skill/discussions)
 
 一套面向 Unreal Engine Niagara 的 AI 辅助特效制作工具。可以从参考视频拆解节奏和运动，也可以从一张设计稿规划特效的形态、材质、出场和消散，再回到工程里制作与复查。
 
