@@ -1,6 +1,6 @@
 # UE VFX Skill
 
-[简体中文](../README.md) · **English**
+[简体中文](../README.md) · **English** · [Discussions](https://github.com/DaxingVFX/UE-VFX-Skill/discussions)
 
 > **Translation notice**  
 > This English version is a direct translation of the Chinese original. It has not been verified.
