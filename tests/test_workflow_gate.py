@@ -44,8 +44,8 @@ class WorkflowGateTest(unittest.TestCase):
     def start(self, scope="new", **options):
         entry = dict(
             target=TARGET, scope=scope, deliver="asset", context="Isolated fixture",
-            invocation=dict(skill="$unreal-vfx", first_message=True, strict=True,
-                            source="Synthetic test: $unreal-vfx, strict workflow and technical rules"),
+            geometry={},
+            invocation=dict(authorized=True, source="Synthetic fixture only: adjust the test material"),
             goal="Set brightness", keep="Shape", criterion="One white pixel",
             approach="reference", basis="Static swatch", asset_plan="Set Brightness to 1",
             material="existing", primary=[CONTROL], systems=[], no_ns="Material only",
@@ -144,12 +144,13 @@ class WorkflowGateTest(unittest.TestCase):
     def test_route_boundaries(self):
         with self.assertRaisesRegex(Stop, "只读"):
             self.start(read_only=True)
-        with self.assertRaisesRegex(Stop, "单项"):
+        with self.assertRaisesRegex(Stop, "local_owner"):
             self.start("local", primary=[CONTROL, "Opacity"])
         route = self.start("revise", approach="mixed", sources=["reference", "sketch"],
                            adaptation="Reuse material")
-        self.assertTrue({"reference-match", "art/sketch", "scene", "workflow/adapt"}
-                        <= set(route["required"]))
+        # The Astra route separates required reading from topic-specific references.
+        self.assertIn("workflow/adapt", route["required"])
+        self.assertTrue({"reference-match", "art/sketch", "scene"} <= set(route["recommended"]))
 
 
 if __name__ == "__main__":
