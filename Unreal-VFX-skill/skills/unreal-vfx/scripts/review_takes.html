@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Astra 14.2 · 同帧盲看</title>
+<style>
+*{box-sizing:border-box}body{background:#0a1015;color:#ecf4f5;margin:0;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(1280px,94vw);margin:4vh auto}header,nav,.line,footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #2c3c47;padding-bottom:14px}
+h1{font-size:clamp(20px,2.2vw,28px);margin:0;letter-spacing:.06em}
+b{font:600 14px ui-monospace,monospace;letter-spacing:.09em;color:#83e1cc}
+small,footer{color:#a9bbc5;font-size:13px}nav{margin:21px 0}button{font:inherit;color:#dce7ec;background:#17232c;min-width:43px;padding:7px 15px;border:1px solid #324550;border-radius:6px;cursor:pointer}
+button[aria-pressed=true],button.primary{background:#8ae7cf;color:#101e22;border-color:#8ae7cf;font-weight:650}
+button:hover{border-color:#9cf8e3}button:disabled{opacity:.45}button:focus-visible,input:focus-visible{outline:2px solid #ffd49a}
+#stage{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));background:#080d10}
+figure{margin:0;position:relative;display:grid;place-items:center;border:1px solid #2a3944}
+figure[hidden]{display:none}figcaption{width:100%;padding:6px 14px;color:#99dccc;background:#111c24;font-weight:600}
+canvas{display:block;width:100%;height:auto;max-height:61vh;object-fit:contain}
+.line{margin:20px 0 16px}input{flex:1;min-width:128px;accent-color:#90e6d1;cursor:pointer}
+output{font:16px ui-monospace,monospace;color:#ffcf95;white-space:nowrap}
+footer{justify-content:space-between;gap:4px;border-top:1px solid #2c3c47;padding-top:13px}
+#buttons{display:flex;gap:6px;flex-wrap:wrap}#note{color:#f5c683}
+</style></head>
+<body><main>
+<header><div><b>ASTRA　14.1　 /　 VFX</b><h1>同帧盲看</h1></div><small id="meta"></small></header>
+<nav><div id="buttons"></div><small>先逐版看动作，再并排看差异</small></nav>
+<div id="note" role="status">正在载入本地画面…</div>
+<section id="stage"></section>
+<div class="line">
+<button class="primary" id="play" disabled>播放</button>
+<button id="prev" aria-label="上一帧">‹</button><button id="next" aria-label="下一帧">›</button>
+<input type="range" id="seek" min="0" value="0" aria-label="帧号"><output id="frame"></output>
+<button id="loop" aria-pressed="false">循环</button></div>
+<footer><span>空格播放或暂停　·　左右键逐帧　·　字母键切换版本</span><span>先记下第一眼的焦点、动势和余韵，再查版本对应关系。</span></footer>
+</main>
+<script id="source" type="application/json">__TAKES_DATA__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const {first,last,fps,size,frames}=JSON.parse(el("source").textContent);
+const ids=Object.keys(frames),panels={},buttons={},end=last-first;
+let active=ids[0],index=0,ready=false,loop=false,playing=false,t0=0,tick=0;
+el("meta").textContent=size.join(" × ")+"　 /　 "+fps+" fps　 /　 "+(end+1)+" 帧";
+el("seek").max=end;
+function draw(k){
+ index=Math.min(end,Math.max(0,k));
+ el("seek").value=index;
+ el("frame").textContent="F"+String(first+index).padStart(3,"0")+" / "+String(last).padStart(3,"0");
+ if(!ready)return;
+ for(const id of ids)if(!panels[id].box.hidden)panels[id].ctx.drawImage(panels[id].images[index],0,0);
+}
+function select(id){
+ active=id;
+ for(const code of ids)panels[code].box.hidden=active!=="all"&&code!==active;
+ for(const [key,btn] of Object.entries(buttons))btn.setAttribute("aria-pressed",String(active===key));
+ draw(index);
+}
+function pause(){playing=false;cancelAnimationFrame(tick);el("play").textContent="播放"}
+function move(k){pause();draw(k)}
+function advance(t){
+ if(!playing)return;
+ const k=Math.max(0,Math.floor((t-t0)*fps/1000));
+ if(k>end&&!loop){move(end);return}
+ draw(k%(end+1));tick=requestAnimationFrame(advance);
+}
+function play(){
+ if(!ready)return;
+ if(playing){pause();return}
+ if(index===end)draw(0);
+ playing=true;t0=performance.now()-index*1000/fps;el("play").textContent="暂停";tick=requestAnimationFrame(advance);
+}
+const loaded=[];
+for(const code of ids){
+ const box=document.createElement("figure"),title=document.createElement("figcaption"),canvas=document.createElement("canvas");
+ title.textContent="版本 "+code;
+ [canvas.width,canvas.height]=size;
+ box.append(title,canvas);el("stage").append(box);
+ const images=frames[code].map(raw=>{const img=new Image();img.src="data:image/png;base64,"+raw;loaded.push(img.decode());return img});
+ panels[code]={box,ctx:canvas.getContext("2d"),images};
+}
+for(const code of ids.concat("all")){
+ const btn=document.createElement("button");btn.textContent=code==="all"?"同步并排":code;
+ btn.onclick=()=>select(code);buttons[code]=btn;el("buttons").append(btn);
+}
+el("play").onclick=play;el("prev").onclick=()=>move(index-1);el("next").onclick=()=>move(index+1);
+el("loop").onclick=()=>{loop=!loop;el("loop").setAttribute("aria-pressed",String(loop))};
+el("seek").oninput=e=>move(+e.target.value);
+document.addEventListener("visibilitychange",()=>{if(document.hidden)pause()});
+document.addEventListener("keydown",e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.code==="Space"){e.preventDefault();if(!e.repeat)play()}
+ if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();move(index+(e.key==="ArrowRight"?1:-1))}
+ if(ids.includes(e.key.toUpperCase()))select(e.key.toUpperCase());
+});
+select(active);
+Promise.all(loaded).then(()=>{ready=true;el("play").disabled=false;el("note").hidden=true;draw(index)}).catch(()=>{el("note").textContent="未能载入所有画面。请回到原始帧检查。"});
+</script></body></html>

@@ -1,16 +1,18 @@
 """VFX texture tool. Standard library only, so it runs on Unreal's bundled Python:
 
   "<resolved-python.exe>" -I vfx_tex.py <command> ...
-Use the interpreter printed by ue_launch.ps1 -Mode Check (3.13/Win64 on UE 5.9).
+Choose a local Python 3 interpreter. No running editor or project is required.
 Prefer pack for a flipbook. Keep input frames intact and use a new output name.
 
 Commands
   info  FILE...                       size and channel layout of PNGs
-  pack  OUT.png IN... [--cols N] [--cell PX] [--luma-alpha] [--pad]
+  pack  OUT.png IN... [--cols N] [--cell PX] [--luma-alpha | --independent-channels] [--pad]
         Pack same-sized PNGs into one grid atlas (SubUV sheet). Row-major, left to right, top to
         bottom, which is the order Niagara's SubImageIndex counts in. --cell downscales each
         input to PX (integer factors only). --luma-alpha replaces alpha with brightness, for
-        art drawn on a black background. Prints the grid to put in the renderer's SubImageSize.
+        art drawn on a black background. For packed data masks, --independent-channels averages
+        R, G, B and A separately on reduction. Default color filtering is alpha-weighted.
+        Prints the grid to put in the renderer's SubImageSize.
   shape KIND OUT.png [--size N]       generate a starter texture: glow | ring | spark | noise | band | streaks | blade
         glow/ring/spark are white with the shape in alpha (sprites). noise is tiling greyscale
         in RGB (import it as kind "tile" and slide it in a card material). band is a soft
@@ -97,6 +99,21 @@ def read_png(path):
         alpha = list(trns or b"") + [255] * (len(pal) - len(trns or b""))
         lut = [bytes((r, g, b, alpha[i])) for i, (r, g, b) in enumerate(pal)]
         rgba[:] = b"".join(lut[i] for i in out)
+    if trns is not None and ctype in (0, 2):
+        # PNG stores each transparent color sample as a big-endian 16-bit integer.
+        if len(trns) != 2 * bpp:
+            raise ValueError(f"{path}: invalid tRNS length")
+        key = struct.unpack(">" + "H" * bpp, trns)
+        if max(key) > 255:
+            raise ValueError(f"{path}: tRNS sample exceeds 8-bit range")
+        # Compare every sample, preserving RGB even at zero alpha.
+        if ctype == 0:
+            rgba[3::4] = out.translate(bytes(0 if i == key[0] else 255 for i in range(256)))
+        else:
+            red, green, blue = key
+            for i in range(0, len(rgba), 4):
+                if rgba[i] == red and rgba[i + 1] == green and rgba[i + 2] == blue:
+                    rgba[i + 3] = 0
     return w, h, rgba, ctype
 
 
@@ -112,8 +129,8 @@ def write_png(path, w, h, rgba):
 
 # ----------------------------------------------------------------------------- ops
 
-def downscale(w, h, rgba, factor):
-    """Box filter by an integer factor, alpha-weighted so transparent texels do not darken edges."""
+def downscale(w, h, rgba, factor, *, independent_channels=False):
+    """Box filter colors with alpha weights, or packed masks as independent byte planes."""
     nw, nh = w // factor, h // factor
     out = bytearray(nw * nh * 4)
     n = factor * factor
@@ -124,12 +141,17 @@ def downscale(w, h, rgba, factor):
                 o = ((y * factor + dy) * w + x * factor) * 4
                 for _ in range(factor):
                     al = rgba[o + 3]
-                    r += rgba[o] * al
-                    g += rgba[o + 1] * al
-                    b += rgba[o + 2] * al
+                    weight = 1 if independent_channels else al
+                    r += rgba[o] * weight
+                    g += rgba[o + 1] * weight
+                    b += rgba[o + 2] * weight
                     a += al
                     o += 4
             i = (y * nw + x) * 4
+            if independent_channels:
+                # Round half up for all four data channels.
+                out[i:i + 4] = bytes((v + n // 2) // n for v in (r, g, b, a))
+                continue
             if a:
                 out[i], out[i + 1], out[i + 2] = r // a, g // a, b // a
             out[i + 3] = a // n
@@ -164,6 +186,11 @@ def cmd_pack(args):
             files.append(a)
     if not files or any(v is not None and v <= 0 for v in opts.values()):
         raise SystemExit("pack: provide an output name and positive dimensions")
+    unknown = flags - {"--independent-channels", "--luma-alpha", "--pad"}
+    if unknown:
+        raise SystemExit("pack: unknown option " + ", ".join(sorted(unknown)))
+    if "--independent-channels" in flags and "--luma-alpha" in flags:
+        raise SystemExit("pack: --independent-channels and --luma-alpha cannot be combined")
     out, inputs = files[0], files[1:]
     if any(os.path.normcase(os.path.realpath(p)) == os.path.normcase(os.path.realpath(out)) for p in inputs):
         raise SystemExit("pack: the output cannot replace an input frame")
@@ -176,7 +203,8 @@ def cmd_pack(args):
             if w % opts["--cell"] or h != w:
                 raise SystemExit("%s: %dx%d cannot be reduced to %d by an integer factor" % (p, w, h, opts["--cell"]))
             if w != opts["--cell"]:
-                w, h, rgba = downscale(w, h, rgba, w // opts["--cell"])
+                w, h, rgba = downscale(w, h, rgba, w // opts["--cell"],
+                                       independent_channels="--independent-channels" in flags)
         if "--luma-alpha" in flags:
             luma_alpha(rgba)
         cells.append((w, h, rgba))
