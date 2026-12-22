@@ -1,4 +1,4 @@
 interface:
-  display_name: "特效原画与 Niagara 动态设计"
-  short_description: "特效原画拆解、三维分层、节奏方案、材质造型和实战可读性评审"
-  default_prompt: "使用 $vfx-concept-to-niagara 分析这套原画的主次、空间和节奏，给出 Niagara 分层及材质造型随时间变化的方案。若有实机画面，指出首要偏差和复验方法。先不操作工程。"
+  display_name: "原画到 Niagara · Astra 14.2"
+  short_description: "从原画或视频比较实现，先推演贴图在已有材质内的动法，再规划素材和试做"
+  default_prompt: "使用 $vfx-concept-to-niagara，保住画稿关系和原片动作，自主选择贴图、归玥材质与发射器。先推演同一素材在已有实例内的动态组合，区分需要生成与可复用的信号。针对关键难点比较实现与代价，提出最能区分结果的试做和改判条件。必要时在联网许可内研究，说明首尾交接、逐层运动、网格材质重载与四视图验证，区分所见、建议与待验处，先不操作工程。"
