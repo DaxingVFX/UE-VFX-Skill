@@ -1,6 +1,6 @@
 # Unreal VFX Skill
 
-`$unreal-vfx` 用于在 Unreal Engine 中拆解参考、制作和修改 Niagara 特效，并在 Sequencer 中编排与验收镜头。当前源码为 **v4.1.1**。
+`$unreal-vfx` 用于在 Unreal Engine 中拆解参考、制作和修改 Niagara 特效，并在 Sequencer 中编排与验收镜头。本页源码为 **Astra 14.2 审阅版**，已发布的 v4.1.1 仍可从原链接下载。
 
 [制作规范](skills/unreal-vfx/SKILL.md) · [使用说明](skills/unreal-vfx/README.md) · [技术变更记录](CHANGELOG.md)
 
@@ -12,13 +12,17 @@
 
 三位作者共同参与本项目的设计讨论、开发与迭代，贡献均等，署名不分先后。团队使用 AI 辅助开发与审查，技术决策和发布审核由团队负责。
 
-[下载 Unreal VFX v4.1.1 安装包与源码](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v4.1.1) · [历史版本](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
+[旧版 Unreal VFX v4.1.1 安装包与源码](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v4.1.1) · [历史版本](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/v2026.12.14)
 
 ## 安装
 
-从源码复制完整的 `skills/unreal-vfx/`，或解压所选版本的 `unreal-vfx-v<版本>.zip`。安装后入口为 `$HOME/.agents/skills/unreal-vfx/SKILL.md`。不同版本使用相同的调用名，切换版本时将旧版另存至技能目录以外，避免混合文件。
+从源码复制完整的 `skills/unreal-vfx/`，或解压 `unreal-vfx-astra14.2-preview.zip`。安装后入口为 `$HOME/.agents/skills/unreal-vfx/SKILL.md`。不同版本使用相同的调用名，切换版本时将旧版另存至技能目录以外，避免混合文件。
 
-新建对话后，第一条消息必须明确指定 `$unreal-vfx` Skill，并要求严格遵循其中的制作流程和技术规范。不得跳过参考拆解、资产规划、制作和验收。开始制作前必须确认已加载的名称、版本与路径，完整读取相关规范。
+审阅版可以先讨论，后续再授权制作。开工前先确认已加载的名称、版本和路径，明确目标工程、允许写入的范围和保护项。自动发现技能不会授予写入权限。仅作分析时保持只读。已发布的 v4.1.1 仍按该版说明在新对话首条消息中明确指定技能并要求遵循制作流程和技术规范。
+
+> 使用 $unreal-vfx。先分析水刃掠过后水滴的去向，说明哪一帧能看出它们有没有脱离刀身。只看提供的资料，不动工程。
+
+[审阅版用法与复测](../ASTRA-REVIEW.md)说明了批次保护、动态证据、贴图工具与回退方法。
 
 ## 模块
 
