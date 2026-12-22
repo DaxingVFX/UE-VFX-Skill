@@ -1,4 +1,4 @@
-> **V2 阅读范围**　下文是完整保留的 V1 技法原文。仅按需借鉴运动和分层。示例数值、颜色、帧率及预算不直接移植。旧脚本路径及任务样例均指原 V1 包，另行保留。Card 的参数布局、固定色彩空间、自制母材质及代码示例均不能直接套用到归玥。按当前父级实际取样和绑定操作。成本必须实测。
+> **配方的适用范围**　下文保留 V1 技法原文。旧版默认顺序、创作限制和任务安排仅说明当时的做法。本次按委托锁定项和实际画面问题选用技法，可组合试放。示例数值、颜色、帧率及预算不直接移植。旧脚本路径及任务样例均指原 V1 包，另行保留。Card 的参数布局、固定色彩空间、自制母材质及代码示例均不能直接套用到归玥。按当前父级实际取样和绑定操作。成本必须实测。
 
 > **Production v1** · Use these original recipes as the default technical starting point. Treat examples and budgets as context. For a portfolio shot, follow the brief and the main skill’s review schedule. Creative departures require explicit direction.
 
