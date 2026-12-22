@@ -1,0 +1,7 @@
+# Optional. Only inspect_channels.py needs Pillow for local image inspection.
+# Tested with standalone Python 3.12 and Pillow 13.0.0. Use a separate virtual environment.
+# Pillow 13.0.0 is affected by GHSA-rr9w-vmjp-9cg9 in ImageMath.
+# This tool does not call ImageMath. Prefer a fixed Pillow release when available.
+# https://github.com/advisories/GHSA-rr9w-vmjp-9cg9
+# UE, the editor bridge and ffprobe are installed separately.
+Pillow>=13.0.0
