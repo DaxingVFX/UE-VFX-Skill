@@ -4,6 +4,12 @@
 
 一套面向 Unreal Engine Niagara 的 AI 辅助特效制作工具。可以从参考视频拆解节奏和运动，也可以从一张设计稿规划特效的形态、材质、出场和消散，再回到工程里制作与复查。
 
+**[Astra 14.2 中文双技能预览版](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/astra-14.2-preview)**　[Unreal VFX 制作包](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/astra-14.2-preview/unreal-vfx-astra14.2-preview.zip) · [Handoff 拆解包](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/astra-14.2-preview/vfx-concept-to-niagara-astra14.2-preview.zip) · [双技能源码](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/astra-14.2-preview/ue-vfx-skill-astra14.2-zh-source.zip)
+
+[安装与回退](INSTALL.zh-CN.md) · [拆解、制作与离线复测](ASTRA-REVIEW.md)。本次保留实测时的版本标识。下方下载表、英文资料和旧作演示仍对应此前发布的版本。
+
+**自由视角仍需人工检查。** 主镜头和多视图记录不能保证侧面、俯视的视觉完整性。请在 UE 中换角度检查轮廓、厚度和层间遮挡。
+
 ## 作品与工程实录 · Showcase
 
 <p align="center">
@@ -107,6 +113,8 @@ https://github.com/user-attachments/assets/5a250b94-be6d-40d1-9788-8a8abe26baf4
 **UE 5.9 兼容性**　团队在 UE 5.9.0（CL 61469031）上用 Unreal VFX v4.1.0 完成过一次 Niagara 制作、Sequencer 编排和成片验收。使用前必须核对当前编辑器的可用工具和参数，详见 [Niagara 参数迁移表](Unreal-VFX-skill/skills/unreal-vfx/references/ue-compatibility.md#niagara)。
 
 ## 下载与安装
+
+正在试用 Astra 14.2 时，请按[预览版安装说明](INSTALL.zh-CN.md)选择安装件。下表保留原版下载。
 
 | Skill | 安装包 | 源码包 |
 | --- | --- | --- |
