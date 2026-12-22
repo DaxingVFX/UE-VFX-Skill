@@ -4,6 +4,10 @@
 
 一套面向 Unreal Engine Niagara 的 AI 辅助特效制作工具。可以从参考视频拆解节奏和运动，也可以从一张设计稿规划特效的形态、材质、出场和消散，再回到工程里制作与复查。
 
+**[Astra 14.2 中文双技能预览版](https://github.com/DaxingVFX/UE-VFX-Skill/releases/tag/astra-14.2-preview)**　[Unreal VFX 制作包](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/astra-14.2-preview/unreal-vfx-astra14.2-preview.zip) · [Handoff 拆解包](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/astra-14.2-preview/vfx-concept-to-niagara-astra14.2-preview.zip) · [双技能源码](https://github.com/DaxingVFX/UE-VFX-Skill/releases/download/astra-14.2-preview/ue-vfx-skill-astra14.2-zh-source.zip)
+
+[安装与回退](https://github.com/DaxingVFX/UE-VFX-Skill/blob/astra-14.2-preview/INSTALL.zh-CN.md) · [浏览 14.2 源码](https://github.com/DaxingVFX/UE-VFX-Skill/tree/astra-14.2-preview) · [反馈问题](https://github.com/DaxingVFX/UE-VFX-Skill/discussions)　预览版需要人工换角度检查峰值和消散。下方稳定版下载和英文版保持不变。
+
 ## 作品与工程实录 · Showcase
 
 <p align="center">
